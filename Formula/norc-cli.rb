@@ -2,8 +2,8 @@
 class NorcCli < Formula
   desc "Headless cron job scheduler for norc"
   homepage "https://norc.app/cli"
-  url "https://registry.npmjs.org/norc-cli/-/norc-cli-0.3.3.tgz"
-  sha256 "5cd74a870485fdb562ee1aec38ec7f3666b9a4ad05c31bab20ee55193c4334ab"
+  url "https://registry.npmjs.org/norc-cli/-/norc-cli-0.4.0.tgz"
+  sha256 "1f07dbba0608ebef7be1eb0705527ce69ce1c47e5d6eb210ab8570e9bca01a11"
   license "MIT"
 
   depends_on "node"
