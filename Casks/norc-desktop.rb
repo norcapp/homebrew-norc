@@ -10,6 +10,8 @@ cask "norc-desktop" do
   desc "GUI for norc's cron job scheduler"
   homepage "https://norc.app/"
 
+  # 0.4.2+ updates itself in-app; Homebrew checks the installed version instead of reinstalling.
+  auto_updates true
   depends_on arch: :arm64
   depends_on :macos
 
