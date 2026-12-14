@@ -2,8 +2,8 @@
 #
 # Releases live in norcapp/norc-desktop (tag v<version>). The dmg is Apple Silicon only.
 cask "norc-desktop" do
-  version "0.4.2"
-  sha256 "b093e6e95471b1b5f7ca85b8386f503ba8ca7b23caf23de599dca91b88983ae9"
+  version "0.4.3"
+  sha256 "22a03fff61d3973a02fadbe817b6238aaa9be6236595d216140ebf7c1a83cf3f"
 
   url "https://github.com/norcapp/norc-desktop/releases/download/v#{version}/norc_#{version}_aarch64.dmg"
   name "norc"
